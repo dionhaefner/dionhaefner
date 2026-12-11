@@ -16,6 +16,7 @@
         {
             "title": "Side projects",
             "repos": [
+                "dionhaefner/rust-colored-flower-pot",
                 "dionhaefner/pyhpc-benchmarks", 
                 "dionhaefner/yahtzotron",
                 "dionhaefner/dionhaefner.github.io"
