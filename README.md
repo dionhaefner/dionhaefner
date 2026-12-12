@@ -25,7 +25,7 @@ Now that you're here, why don't you check out some of my projects?
 
 <a href="https://github.com/pasteurlabs"><img src="https://avatars.githubusercontent.com/u/94583413?v=4&s=16" alt="pasteurlabs" width="16"></a>
 <a href="https://github.com/pasteurlabs/tesseract-core"><b>pasteurlabs</b> / <b>tesseract-core</b></a>
- — :star: 142
+ — :star: 143
 
 > Universal components for differentiable scientific computing. :package:
 
@@ -33,7 +33,7 @@ Now that you're here, why don't you check out some of my projects?
 
 <a href="https://github.com/DHI"><img src="https://avatars.githubusercontent.com/u/32934768?v=4&s=16" alt="DHI" width="16"></a>
 <a href="https://github.com/DHI/terracotta"><b>DHI</b> / <b>terracotta</b></a>
- — :star: 758
+ — :star: 760
 
 > A light-weight, versatile XYZ tile server, built with Flask and Rasterio :earth_africa:
 
@@ -41,7 +41,7 @@ Now that you're here, why don't you check out some of my projects?
 
 <a href="https://github.com/mpi4jax"><img src="https://avatars.githubusercontent.com/u/81360121?v=4&s=16" alt="mpi4jax" width="16"></a>
 <a href="https://github.com/mpi4jax/mpi4jax"><b>mpi4jax</b> / <b>mpi4jax</b></a>
- — :star: 553
+ — :star: 554
 
 > Zero-copy MPI communication of JAX arrays, for turbo-charged HPC applications in Python :zap:
 
@@ -52,6 +52,14 @@ Now that you're here, why don't you check out some of my projects?
 ### Side projects
 
 
+
+
+
+<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
+<a href="https://github.com/dionhaefner/rust-colored-flower-pot"><b>dionhaefner</b> / <b>rust-colored-flower-pot</b></a>
+ — :star: 9
+
+> Fast, interactive raster maps and web apps from any GeoTIFF catalog. Rewrite of Terracotta in Rust. :crab: :potted_plant:
 
 
 
@@ -172,6 +180,6 @@ Now that you're here, why don't you check out some of my projects?
 
 <p align="right">
 <sub>
-<a href="https://github.com/dionhaefner/dionhaefner">Last updated 2026-12-11</a>
+<a href="https://github.com/dionhaefner/dionhaefner">Last updated 2026-12-12</a>
 </sub>
 </p>
