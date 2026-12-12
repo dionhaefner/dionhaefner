@@ -17,7 +17,7 @@ Now that you're here, why don't you check out some of my projects?
 
 <a href="https://github.com/team-ocean"><img src="https://avatars.githubusercontent.com/u/57774860?v=4&s=16" alt="team-ocean" width="16"></a>
 <a href="https://github.com/team-ocean/veros"><b>team-ocean</b> / <b>veros</b></a>
- — :star: 403
+ — :star: 404
 
 > The versatile ocean simulator, in pure Python, powered by JAX.
 
@@ -25,7 +25,7 @@ Now that you're here, why don't you check out some of my projects?
 
 <a href="https://github.com/pasteurlabs"><img src="https://avatars.githubusercontent.com/u/94583413?v=4&s=16" alt="pasteurlabs" width="16"></a>
 <a href="https://github.com/pasteurlabs/tesseract-core"><b>pasteurlabs</b> / <b>tesseract-core</b></a>
- — :star: 143
+ — :star: 145
 
 > Universal components for differentiable scientific computing. :package:
 
@@ -57,7 +57,7 @@ Now that you're here, why don't you check out some of my projects?
 
 <a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/rust-colored-flower-pot"><b>dionhaefner</b> / <b>rust-colored-flower-pot</b></a>
- — :star: 9
+ — :star: 10
 
 > Fast, interactive raster maps and web apps from any GeoTIFF catalog. Rewrite of Terracotta in Rust. :crab: :potted_plant:
 
