@@ -25,7 +25,7 @@ Now that you're here, why don't you check out some of my projects?
 
 <a href="https://github.com/pasteurlabs"><img src="https://avatars.githubusercontent.com/u/94583413?v=4&s=16" alt="pasteurlabs" width="16"></a>
 <a href="https://github.com/pasteurlabs/tesseract-core"><b>pasteurlabs</b> / <b>tesseract-core</b></a>
- — :star: 144
+ — :star: 146
 
 > Universal components for differentiable scientific computing. :package:
 
@@ -57,7 +57,7 @@ Now that you're here, why don't you check out some of my projects?
 
 <a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/rust-colored-flower-pot"><b>dionhaefner</b> / <b>rust-colored-flower-pot</b></a>
- — :star: 10
+ — :star: 11
 
 > Fast, interactive raster maps and web apps from any GeoTIFF catalog. Rewrite of Terracotta in Rust. :crab: :potted_plant:
 
@@ -180,6 +180,6 @@ Now that you're here, why don't you check out some of my projects?
 
 <p align="right">
 <sub>
-<a href="https://github.com/dionhaefner/dionhaefner">Last updated 2026-12-17</a>
+<a href="https://github.com/dionhaefner/dionhaefner">Last updated 2026-12-18</a>
 </sub>
 </p>
