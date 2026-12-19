@@ -25,6 +25,7 @@
         {
             "title": "Science applications",
             "repos": [
+                "pasteurlabs/mosaic",
                 "dionhaefner/rogue-wave-discovery",
                 "dionhaefner/FOWD"
             ]
