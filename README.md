@@ -15,7 +15,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/team-ocean"><img src="https://avatars.githubusercontent.com/u/57774860?v=4&s=16" alt="team-ocean" width="16"></a>
+<a href="https://github.com/team-ocean"><img src="https://avatars.githubusercontent.com/u/57774860?v=4&s=48" alt="team-ocean" width="16"></a>
 <a href="https://github.com/team-ocean/veros"><b>team-ocean</b> / <b>veros</b></a>
  — :star: 405
 
@@ -23,7 +23,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/pasteurlabs"><img src="https://avatars.githubusercontent.com/u/94583413?v=4&s=16" alt="pasteurlabs" width="16"></a>
+<a href="https://github.com/pasteurlabs"><img src="https://avatars.githubusercontent.com/u/94583413?v=4&s=48" alt="pasteurlabs" width="16"></a>
 <a href="https://github.com/pasteurlabs/tesseract-core"><b>pasteurlabs</b> / <b>tesseract-core</b></a>
  — :star: 146
 
@@ -31,7 +31,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/DHI"><img src="https://avatars.githubusercontent.com/u/32934768?v=4&s=16" alt="DHI" width="16"></a>
+<a href="https://github.com/DHI"><img src="https://avatars.githubusercontent.com/u/32934768?v=4&s=48" alt="DHI" width="16"></a>
 <a href="https://github.com/DHI/terracotta"><b>DHI</b> / <b>terracotta</b></a>
  — :star: 760
 
@@ -39,7 +39,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/mpi4jax"><img src="https://avatars.githubusercontent.com/u/81360121?v=4&s=16" alt="mpi4jax" width="16"></a>
+<a href="https://github.com/mpi4jax"><img src="https://avatars.githubusercontent.com/u/81360121?v=4&s=48" alt="mpi4jax" width="16"></a>
 <a href="https://github.com/mpi4jax/mpi4jax"><b>mpi4jax</b> / <b>mpi4jax</b></a>
  — :star: 554
 
@@ -55,7 +55,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
+<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=48" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/rust-colored-flower-pot"><b>dionhaefner</b> / <b>rust-colored-flower-pot</b></a>
  — :star: 11
 
@@ -63,7 +63,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
+<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=48" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/pyhpc-benchmarks"><b>dionhaefner</b> / <b>pyhpc-benchmarks</b></a>
  — :star: 337
 
@@ -71,7 +71,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
+<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=48" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/yahtzotron"><b>dionhaefner</b> / <b>yahtzotron</b></a>
  — :star: 23
 
@@ -79,7 +79,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
+<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=48" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/dionhaefner.github.io"><b>dionhaefner</b> / <b>dionhaefner.github.io</b></a>
 
 
@@ -95,7 +95,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/pasteurlabs"><img src="https://avatars.githubusercontent.com/u/94583413?v=4&s=16" alt="pasteurlabs" width="16"></a>
+<a href="https://github.com/pasteurlabs"><img src="https://avatars.githubusercontent.com/u/94583413?v=4&s=48" alt="pasteurlabs" width="16"></a>
 <a href="https://github.com/pasteurlabs/mosaic"><b>pasteurlabs</b> / <b>mosaic</b></a>
  — :star: 38
 
@@ -103,7 +103,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
+<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=48" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/rogue-wave-discovery"><b>dionhaefner</b> / <b>rogue-wave-discovery</b></a>
  — :star: 14
 
@@ -111,7 +111,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
+<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=48" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/FOWD"><b>dionhaefner</b> / <b>FOWD</b></a>
  — :star: 14
 
@@ -129,7 +129,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
+<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=48" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/cv"><b>dionhaefner</b> / <b>cv</b></a>
  — :star: 4
 
@@ -137,7 +137,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
+<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=48" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/bayesian-histograms"><b>dionhaefner</b> / <b>bayesian-histograms</b></a>
  — :star: 29
 
@@ -145,7 +145,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
+<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=48" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/dionsthesis"><b>dionhaefner</b> / <b>dionsthesis</b></a>
  — :star: 12
 
@@ -153,7 +153,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
+<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=48" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/pgfcache"><b>dionhaefner</b> / <b>pgfcache</b></a>
  — :star: 13
 
@@ -161,7 +161,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
+<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=48" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/shallow-water"><b>dionhaefner</b> / <b>shallow-water</b></a>
  — :star: 18
 
@@ -169,7 +169,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
+<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=48" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/attractive"><b>dionhaefner</b> / <b>attractive</b></a>
  — :star: 3
 
@@ -177,7 +177,7 @@ Now that you're here, why don't you check out some of my projects?
 
 
 
-<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=16" alt="dionhaefner" width="16"></a>
+<a href="https://github.com/dionhaefner"><img src="https://avatars.githubusercontent.com/u/11994217?v=4&s=48" alt="dionhaefner" width="16"></a>
 <a href="https://github.com/dionhaefner/fly"><b>dionhaefner</b> / <b>fly</b></a>
  — :star: 10
 
@@ -188,6 +188,6 @@ Now that you're here, why don't you check out some of my projects?
 
 <p align="right">
 <sub>
-<a href="https://github.com/dionhaefner/dionhaefner">Last updated 2026-12-20</a>
+<a href="https://github.com/dionhaefner/dionhaefner">Last updated 2026-12-21</a>
 </sub>
 </p>
