@@ -25,7 +25,7 @@ Now that you're here, why don't you check out some of my projects?
 
 <a href="https://github.com/pasteurlabs"><img src="https://avatars.githubusercontent.com/u/94583413?v=4&s=48" alt="pasteurlabs" width="16"></a>
 <a href="https://github.com/pasteurlabs/tesseract-core"><b>pasteurlabs</b> / <b>tesseract-core</b></a>
- — :star: 146
+ — :star: 147
 
 > Universal components for differentiable scientific computing. :package:
 
@@ -97,7 +97,7 @@ Now that you're here, why don't you check out some of my projects?
 
 <a href="https://github.com/pasteurlabs"><img src="https://avatars.githubusercontent.com/u/94583413?v=4&s=48" alt="pasteurlabs" width="16"></a>
 <a href="https://github.com/pasteurlabs/mosaic"><b>pasteurlabs</b> / <b>mosaic</b></a>
- — :star: 38
+ — :star: 39
 
 > A benchmark suite for differentiable physics solvers.
 
@@ -188,6 +188,6 @@ Now that you're here, why don't you check out some of my projects?
 
 <p align="right">
 <sub>
-<a href="https://github.com/dionhaefner/dionhaefner">Last updated 2026-12-25</a>
+<a href="https://github.com/dionhaefner/dionhaefner">Last updated 2026-12-26</a>
 </sub>
 </p>
